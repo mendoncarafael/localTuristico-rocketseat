@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.my-inf {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-menu ul { 
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    font-size: 26px;
+}
+
+.git {
+    color: rgb(78, 78, 78);
+}
+.link {
+    color: rgb(9, 123, 216);
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.cont-inf h3 {
+    color: #E1624F;
+    text-transform: uppercase;
+    font-size: 16px;
+    margin-bottom: 10px;
+    margin-left: 80px;
+}
+
+.main-img {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.main-img img {
+    border-radius: 50px;
+    max-width: 100%;
+    max-height: 85dvh;
+
+}
+
+.main-text {
+    font-size: 16px;
+    max-width: 90%;
+    margin: auto;
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+    color: #333333;
+}
+
+.main-title h1 {
+    font-size: 36px;
+    margin-left: 80px;
+}
+
+hr {
+    width: 90%;
+    margin: auto;
+    margin-top: 20px;
+    color: #D9D9D9
+}
+
+.sub-inf h3 {
+    color: #E1624F;
+    text-transform: uppercase;
+    font-size: 16px;
+    margin-left: 80px;
+}
+
+.sub-title h2 {
+    font-size: 26px;
+    margin-left: 80px;
+    margin-top: 10px;
+}
+
+.sub-title p {
+    font-size: 16px;
+    margin-left: 80px;
+    margin-top: 20px;
+    max-width: 90%;
+}
+
+.sub-img {
+    display: flex;
+    max-height: 40dvh;
+    max-width: 90%;
+    margin: auto;
+}
+
+.sub-img img {
+    object-fit: cover;
+    background-size: cover; 
+    margin-top: 30px;
+    border-radius: 50px;
+    width: 100%;
+
+}
+
+.sub-text {
+    font-size: 16px;
+    max-width: 90%;
+    margin: auto;
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+    color: #333333;
+}
