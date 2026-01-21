@@ -6,6 +6,10 @@
     padding: 0;
 }
 
+:root {
+    --marginLeft: 80px;
+}
+
 .my-inf {
     display: flex;
     justify-content: center;
@@ -46,7 +50,7 @@
     text-transform: uppercase;
     font-size: 16px;
     margin-bottom: 10px;
-    margin-left: 80px;
+      margin-left: var(--marginLeft);
 }
 
 .main-img {
@@ -74,10 +78,10 @@
 
 .main-title h1 {
     font-size: 36px;
-    margin-left: 80px;
+      margin-left: var(--marginLeft);
 }
 
-hr {
+.main-hr {
     width: 90%;
     margin: auto;
     margin-top: 20px;
@@ -88,18 +92,18 @@ hr {
     color: #E1624F;
     text-transform: uppercase;
     font-size: 16px;
-    margin-left: 80px;
+      margin-left: var(--marginLeft);
 }
 
 .sub-title h2 {
     font-size: 26px;
-    margin-left: 80px;
+      margin-left: var(--marginLeft);
     margin-top: 10px;
 }
 
 .sub-title p {
     font-size: 16px;
-    margin-left: 80px;
+      margin-left: var(--marginLeft);
     margin-top: 20px;
     max-width: 90%;
 }
@@ -128,4 +132,65 @@ hr {
     text-align: center;
     margin-top: 10px;
     color: #333333;
+}
+
+.sub-inf-text {
+    font-size: 16px;
+    max-width: 90%;
+    margin-left: var(--marginLeft);
+    padding: 10px;
+    margin-top: 10px;
+    color: #333333;
+}
+
+.inf-list {
+    margin-left:25px;
+}
+
+.inf-local {
+    padding: 10px;
+}
+
+.inf-local h2 {
+    font-size: 26px;
+    font-weight: bold;
+}
+.inf-local p {
+    color: #333333;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+.inf-list a {
+    text-decoration: none;
+    font-weight: 700;
+}
+
+
+.footer-hr {
+    width: 70%;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.cont-footer {
+    margin-top: 30px;
+    margin: auto;
+    width: 80%;
+}
+
+.cont-footer p {
+    max-width: 80%;
+    text-align: center;
+    margin: auto;
+}
+
+.footer {
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.footer p {
+    text-align: center;
 }
